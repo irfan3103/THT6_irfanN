@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irfan Natanael</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #0078ff, #00c6ff);
+      color: #333;
+    }
+
+    header {
+      background-color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px 40px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 700;
+      color: #0078ff;
+    }
+
+    .profile-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #ffffff;
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 0 0 20px 20px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      gap: 40px;
+    }
+
+    .profile-photo {
+      flex: 1 1 250px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-photo img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #0078ff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .profile-info {
+      flex: 1 1 400px;
+    }
+
+    .profile-info h1 {
+      font-size: 32px;
+      margin: 0;
+      color: #333;
+    }
+
+    .profile-info h3 {
+      color: #0078ff;
+      font-weight: 500;
+      margin-top: 8px;
+      margin-bottom: 20px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      background-color: #0078ff;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .social-links a:hover {
+      background-color: #005dc0;
+    }
+
+    /* ===== ABOUT ME SECTION ===== */
+    .about-section {
+      background-color: #ffffff;
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      text-align: center;
+    }
+
+    .about-section h2 {
+      color: #0078ff;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #555;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .contact-section {
+      max-width: 900px;
+      margin: 40px auto 80px;
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .contact-section h2 {
+      color: #0078ff;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+    }
+
+    .error-message {
+      color: #ff0000;
+      font-size: 14px;
+      margin-top: 5px;
+      display: block;
+    }
+
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    label {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #0078ff;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    button {
+      width: 150px;
+      align-self: center;
+      background-color: #0078ff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #005dc0;
+    }
+
+    @media (max-width: 768px) {
+      .profile-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-info {
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="profile-section">
+    <div class="profile-photo">
+      <img src="WhatsApp Image 2025-10-17 at 10.37.34_51a48f0c.jpg" alt="Foto Profil">
+    </div>
+
+    <div class="profile-info">
+      <h1>Irfan Natanael</h1>
+      <h3>Web Developer</h3>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/irfan-natanael-06302323a">LinkedIn</a>
+        <a href="mailto:natanaelirfan@gmail.com">Email</a>
+        <a href="https://github.com/irfan3103">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>About Me</h2>
+    <p>
+      Saya adalah seorang Web Developer yang memiliki passion dalam menciptakan pengalaman digital yang menarik, modern, dan fungsional.
+      Saya senang belajar teknologi baru dan terus mengembangkan kemampuan saya di bidang front-end dan back-end development.
+      Dengan semangat kolaborasi dan kreativitas, saya berkomitmen untuk menghadirkan solusi web yang bermanfaat dan efisien.
+    </p>
+  </section>
+
+  <section class="contact-section">
+  <h2>Hubungi Saya</h2>
+
+  <p id="successMessage" style="color: #28a745; text-align:center; font-weight:600; display:none;">
+    Pesan berhasil dikirim!
+  </p>
+
+  <form id="contactForm">
+    <div>
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda">
+      <small class="error-message" id="namaError"></small>
+    </div>
+
+    <div>
+      <label for="telepon">Nomor Telepon</label>
+      <input type="tel" id="telepon" name="telepon" placeholder="+62 812 3456 7890">
+      <small class="error-message" id="teleponError"></small>
+    </div>
+
+    <div>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="nama@email.com">
+      <small class="error-message" id="emailError"></small>
+    </div>
+
+    <div>
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini..."></textarea>
+      <small class="error-message" id="pesanError"></small>
+    </div>
+
+    <button type="submit">Kirim Pesan</button>
+  </form>
+</section>
+
+
+</body>
+</html>
